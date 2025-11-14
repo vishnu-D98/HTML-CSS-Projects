@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login & SignUp</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+</head>
+
+<body>
+    
+    <section>
+
+        <div class="container">
+
+            <div class="row d-flex align-items-center justify-content-center out">
+
+                <div class="col-md-8 col-lg-6 col-xl-6 pb-5">
+                    <img src="./img/wmremove-transformed.jpeg"  class="img-fluid rounded-5" alt="Phone image" />
+                </div>
+
+                <div class="col-md-7 col-lg-5 col-xl-5">
+
+                    <form class="p-5">
+
+                        <div class="input-bar form-outline mb-4">
+                             <input type="text" id="form1Example" class="form-control" placeholder="First name">
+                        </div>
+
+                        <div class="input-bar form-outline mb-4">
+                             <input type="text" id="form1Example" class="form-control" placeholder="Last name">
+                        </div>
+
+                        <div class="input-bar form-outline mb-4">
+                            <input type="email" id="form1Example" class="form-control " placeholder="Email"/>
+                        </div>
+
+                        <div class="input-bar form-outline mb-4">
+                            <input type="date" id="birthday" class="form-control" placeholder="Birth Date">
+                        </div>
+
+                        <div class="input-bar mb-2">
+                            <input type="password" placeholder="Password" id="myInput"/>
+                            <div class="input-icon">
+                                <button type="button" onclick="myFunction()">
+                                    <i id="eyeIcon" class="input-icon fa-solid fa-eye-slash"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                         <div class="input-bar mb-5">
+                            <input type="password" placeholder="Confirm Password" id="myInput1"/>
+                            <div class="input-icon">
+                                <button type="button" onclick="myFunction1()">
+                                    <i id="eyeIcon" class="input-icon fa-solid fa-eye-slash"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- <button type="submit" class="linka btn btn-primary btn-sm btn-block rounded-5"> <a class="linka" href="#">   </a> </button> -->
+                         <a class="btn btn-outline-warning btn-md rounded-3 linka" href="./login.html" role="button"> </i> Sign Up </a>
+
+
+                        <div class="divider d-flex align-items-center my-4">
+                            <p class="text-center fw-bold mx-3 mb-0 text-muted"> OR </p>
+                        </div>
+
+                        <a class="btn btn-outline-dark btn-sm btn-block mb-1" style="background-color: #3b5998" href="#!" role="button"> <i class="fab fa-facebook-f me-2"></i> Continue with Facebook </a>
+                        <a class="btn btn-outline-dark btn-sm mb-1" style="background-color: #55acee" href="#!" role="button"> <i class="fab fa-twitter me-2"></i> Continue with Twitter </a>
+
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+<script>
+    
+function myFunction() {
+    const input = document.getElementById("myInput");
+    const icon = document.getElementById("eyeIcon");
+
+    if (input.type === "password") {
+        input.type = "text";
+        icon.classList.replace("fa-eye-slash", "fa-eye");
+    } else {
+        input.type = "password";
+        icon.classList.replace("fa-eye", "fa-eye-slash");
+    }
+}
+
+function myFunction1() {
+    const input = document.getElementById("myInput1");
+    const icon = document.getElementById("eyeIcon");
+
+    if (input.type === "password") {
+        input.type = "text";
+        icon.classList.replace("fa-eye-slash", "fa-eye");
+    } else {
+        input.type = "password";
+        icon.classList.replace("fa-eye", "fa-eye-slash");
+    }
+}
+</script>
+
+</html>

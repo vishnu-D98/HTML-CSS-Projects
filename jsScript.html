@@ -1,0 +1,130 @@
+<!-- 1) Write a simple JavaScript program that checks a person's age and determines whether they are a child, teenager, adult, or senior. -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>Age Checker</title>
+</head>
+
+<body>
+
+	<!-- <script>
+    // Ask user for age :
+    let age = prompt("Enter your age:");
+
+    // Convert input to a number :
+    age = Number(age);
+
+    // Check the age :
+    if (isNaN(age) || age < 0) {
+      alert("Please enter a valid age!");
+    } else if (age < 13) {
+      alert("You are a Child.");
+    } else if (age >= 13 && age < 20) {
+      alert("You are a Teenager.");
+    } else if (age >= 20 && age < 60) {
+      alert("You are an Adult.");
+    } else {
+      alert("You are a Senior.");
+    }
+  </script> -->
+
+	<!-- 2) Even or Odd Number Checker Write a JavaScript program that checks whether a number entered by the user is even or odd.   -->
+	<!--  
+  <script>
+    // Ask the user for a number
+    let number = prompt("Enter a number:");
+
+    // Convert input to an integer
+    number = parseInt(number);
+
+    // Check if number is valid
+    if (isNaN(number)) {
+      alert("Please enter a valid number!");
+    } else {
+      // Check even or odd
+      if (number % 2 === 0) {
+        alert(number + " is Even");
+      } else {
+        alert(number + " is Odd");
+      }
+    }
+  </script> -->
+
+	<!-- 3) Fruit Price Checker Write a JavaScript program that asks the user to enter the name of a fruit (e.g., "apple", "banana", "orange") 
+   and then displays the price for that fruit. Use the switch statement to handle different fruits. -->
+
+	<!-- <script>
+    // Ask user to enter a fruit name
+    let fruit = prompt("Enter the name of a fruit (e.g., apple, banana, orange):").toLowerCase();
+
+    let price;
+
+    // Switch statement for fruit prices
+    switch (fruit) {
+      case "apple":
+        price = "₹120 per kg";
+        break;
+      case "banana":
+        price = "₹60 per dozen";
+        break;
+      case "orange":
+        price = "₹90 per kg";
+        break;
+      case "mango":
+        price = "₹150 per kg";
+        break;
+      case "grapes":
+        price = "₹80 per kg";
+        break;
+      default:
+        price = "Sorry, price not available for this fruit.";
+    }
+
+    // Display result
+    alert(`The price of ${fruit} is ${price}`);
+  </script> -->
+
+	<!-- 4) Write a JavaScript program that takes a score (0-100) as input from the user and evaluates the grade based on the following criteria:
+
+		A: 90 or above
+		B: 80-89
+		C: 70-79
+		D: 60-69
+		F: Below 60
+		Use else if to determine the grade. -->
+
+	<script>
+		// Take score input from the user
+		let score = parseInt(prompt("Enter your score (0-100):"));
+
+		// Check if the score is valid
+		if (isNaN(score) || score < 0 || score > 100) {
+
+			alert("Please enter a valid score between 0 and 100.");
+
+		} else {
+
+			let grade;
+
+			if (score >= 90) {
+				grade = "A";
+			} else if (score >= 80) {
+				grade = "B";
+			} else if (score >= 70) {
+				grade = "C";
+			} else if (score >= 60) {
+				grade = "D";
+			} else {
+				grade = "F";
+			}
+			alert(`Your grade is: ${grade}`);
+
+		}
+
+	</script>
+
+</body>
+
+</html>

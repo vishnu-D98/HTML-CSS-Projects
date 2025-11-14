@@ -1,0 +1,64 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.linka {
+    text-decoration: none;
+    color:rgb(201, 14, 83);
+    background-color: rgb(236, 243, 211);
+    border-radius: 30px;
+    padding: 10px;
+    font-weight: 500;
+}
+
+.linka2 {
+    text-decoration: none;
+    color:rgb(32, 235, 235);
+    background-color: rgb(217, 141, 253);
+    border-radius: 30px;
+    padding: 10px;
+    font-weight: 500;
+}
+
+.SignImg {
+    width: 400px;
+}
+
+.input-bar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    max-width: 590px;
+    /* border: 1px solid #3f44547d; */
+    padding: 1rem;
+    border-radius: 3rem;
+    /* background-color: #3f44547d; */
+    /* color: white; */
+}
+
+.input-bar:hover ,
+.input-bar:focus-within {
+    box-shadow: 0 0 4px 1px rgb(234, 221, 221);
+    /* background-color: #3f44547d; */
+}
+
+.input-bar input {
+    flex: 1;
+    border: none;
+    outline: none;
+    width: 100%;
+    /* background-color: #3f44547d; */
+}
+
+
+
+.input-icon {
+    /* background: transparent; */
+    /* background-color: #3f44547d; */
+    /* color: white; */
+    border: none;
+
+}
+
